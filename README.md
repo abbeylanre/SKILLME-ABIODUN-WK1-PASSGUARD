@@ -46,12 +46,14 @@ python passguard.py
 ## 7. Screenshots
 The following screenshots demonstrate the development and testing of the Passguad applicattion.
 ### Project coding
+
 ![Passguard Code1](./Screenshots/python-code1.png)
 
 
 ![Passguard Code2](./Screenshots/python-code2.png)
 
 ### Application testing.
+
 Weak Password
 ![Weak password](./Screenshots/weak-password.png)
 
