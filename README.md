@@ -1,7 +1,7 @@
 # PassGuard – Password Strength Checker
 
 ## 1. Project Overview
-**PassGuard** is a beginner-friendly Python cybersecurity project designed to evaluate password strength based on specific security requirements. 
+**PassGuard** is a beginner-friendly Python cybersecurity project developed as part of the **SkillMe Cybersecurity Internship**. It is designed to evaluate password strength based on specific security requirements.
 
 It helps users understand the importance of creating strong passwords by checking password length, lowercase letters, uppercase letters, numbers, and special characters.
 
@@ -34,5 +34,5 @@ The application securely accepts a password through the terminal (masking input 
 1. Ensure **Python 3** is installed on your system.
 2. Clone this repository and navigate into the project folder:
    ```bash
-   git clone [https://github.com/yourusername/passguard.git](https://github.com/yourusername/passguard.git)
-   cd passguard
+   git clone [https://github.com/abbeylanre/SKILLME-ABIODUN-WK1-PASSGUARD.git](https://github.com/abbeylanre/SKILLME-ABIODUN-WK1-PASSGUARD.git)
+   cd SKILLME-ABIODUN-WK1-PASSGUARD
