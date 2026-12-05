@@ -1,38 +1,73 @@
 # PassGuard – Password Strength Checker
 
 ## 1. Project Overview
-**PassGuard** is a beginner-friendly Python cybersecurity project developed as part of the **SkillMe Cybersecurity Internship**. It is designed to evaluate password strength based on specific security requirements.
+PassGuard is a beginner-friendly Python cybersecurity project designed to evaluate password strength based on specific security requirements.
 
 It helps users understand the importance of creating strong passwords by checking password length, lowercase letters, uppercase letters, numbers, and special characters.
 
 ## 2. Project Objectives
-* Understand basic password security principles.
-* Apply Python programming concepts to a cybersecurity problem.
-* Identify **Weak**, **Medium**, and **Strong** passwords.
-* Provide actionable recommendations for improving password strength.
+- Understand basic password security principles.
+- Apply Python programming concepts to a cybersecurity problem.
+- Identify weak, medium, and strong passwords.
+- Provide recommendations for improving password strength.
 
 ## 3. Technologies Used
-* **Language:** Python 3
-* **Standard Library:** `getpass` module (for hidden terminal input)
-* **Editor:** Visual Studio Code
+- Python 3
+- Visual Studio Code
+- Python Getpass Module
 
 ## 4. Features
-* Password length validation
-* Lowercase & uppercase character detection
-* Number & special character detection
-* Password strength scoring system
-* Automated suggestions for improving weak passwords
+- Password length validation.
+- Lowercase character detection.
+- Uppercase character detection.
+- Number detection.
+- Special character detection.
+- Password strength scoring.
+- Suggestions for improving weak passwords.
 
 ## 5. How It Works
-The application securely accepts a password through the terminal (masking input via `getpass`) and evaluates it against predefined security criteria. Based on the total criteria met, it assigns a score and categorizes the password as:
-* **Weak**
-* **Medium**
-* **Strong**
+The application accepts a password through the terminal and evaluates it against predefined password requirements.
+
+It assigns a score and categorises the password as:
+
+- Weak
+- Medium
+- Strong
 
 ## 6. How to Run the Project
+1. Install Python 3.
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
+4. Run the following command:
+```bash
+python passguard.py
+```
 
-1. Ensure **Python 3** is installed on your system.
-2. Clone this repository and navigate into the project folder:
-   ```bash
-   git clone [https://github.com/abbeylanre/SKILLME-ABIODUN-WK1-PASSGUARD.git](https://github.com/abbeylanre/SKILLME-ABIODUN-WK1-PASSGUARD.git)
-   cd SKILLME-ABIODUN-WK1-PASSGUARD
+## 7. Screenshots
+Screenshots of the application and its testing results are provided in the screenshots folder.
+
+![python1 Screenshot](./Screenshots/python-code1.png)
+![python2 Screenshot](./Screenshots/python-code2.png)
+
+Password Testing Results
+Weak Password
+![Weak password](./Screenshots/weak-password.png)
+Medium Password
+![Medium password](./Screenshots/medium-password.png)
+Strong Password
+![Strong password](./Screenshots/strong-password.png)
+
+## 8. Ethical Considerations
+This application is intended for educational purposes and local password-strength testing.
+
+Users should never enter their actual personal or banking passwords into demonstration applications.
+
+## 9. Learning Outcome
+Through this project, I practised:
+
+- Python functions.
+- Conditional statements.
+- Loops and iteration.
+- String methods.
+- Boolean logic.
+- Basic cybersecurity principles.
