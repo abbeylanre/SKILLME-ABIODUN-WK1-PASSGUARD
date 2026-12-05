@@ -44,15 +44,15 @@ python passguard.py
 ```
 
 ## 7. Screenshots
-coding
-![python1 Screenshot](./Screenshots/python-code1.png)
+The following screenshots demonstrate the development and testing of the Passguad applicattion.
+### Project coding
+![Passguard Code1](./Screenshots/python-code1.png)
 
 
-![python2 Screenshot](./Screenshots/python-code2.png)
+![Passguard Code2](./Screenshots/python-code2.png)
 
-Password Testing Results
+### Application testing.
 Weak Password
-
 ![Weak password](./Screenshots/weak-password.png)
 
 Medium Password
