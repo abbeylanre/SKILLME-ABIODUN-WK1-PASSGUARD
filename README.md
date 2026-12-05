@@ -44,17 +44,23 @@ python passguard.py
 ```
 
 ## 7. Screenshots
-Screenshots of the application and its testing results are provided in the screenshots folder.
-
+coding
 ![python1 Screenshot](./Screenshots/python-code1.png)
+
+
 ![python2 Screenshot](./Screenshots/python-code2.png)
 
 Password Testing Results
 Weak Password
+
 ![Weak password](./Screenshots/weak-password.png)
+
 Medium Password
+
 ![Medium password](./Screenshots/medium-password.png)
+
 Strong Password
+
 ![Strong password](./Screenshots/strong-password.png)
 
 ## 8. Ethical Considerations
